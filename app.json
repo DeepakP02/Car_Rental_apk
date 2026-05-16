@@ -1,0 +1,46 @@
+{
+  "expo": {
+    "name": "CarRentalManagement",
+    "slug": "car-rental-management",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./src/assets/logo.png",
+    "userInterfaceStyle": "light",
+    "splash": {
+      "resizeMode": "contain",
+      "backgroundColor": "#ffffff"
+    },
+    "assetBundlePatterns": [
+      "**/*"
+    ],
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.carrentalmanagement",
+      "buildNumber": "7",
+      "infoPlist": {
+        "ITSAppUsesNonExemptEncryption": false,
+        "NSCameraUsageDescription": "This app uses the camera to scan QR codes and take vehicle photos.",
+        "NSPhotoLibraryUsageDescription": "This app accesses your photos to allow you to upload vehicle images and documents.",
+        "NSFaceIDUsageDescription": "This app uses Face ID for secure biometric login."
+      }
+    },
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./src/assets/logo.png",
+        "backgroundColor": "#ffffff"
+      },
+      "package": "com.carrentalmanagement",
+      "softwareKeyboardLayoutMode": "pan"
+    },
+    "plugins": [
+      "@react-native-community/datetimepicker",
+      "expo-secure-store",
+      "expo-sharing"
+    ],
+    "extra": {
+      "eas": {
+        "projectId": "08a72fa5-1323-40d0-90a9-73f060feed40"
+      }
+    }
+  }
+}
